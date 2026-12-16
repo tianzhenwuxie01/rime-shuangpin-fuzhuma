@@ -5284,4 +5284,15 @@ sort: by_weight
 # 2026-12-16 新增：知乎热榜缺词人名（2 词）
 魏翔	wei;hg;hg;gw;us;hi;xa;tv;hv; xiang;yx;yx;yy;fd;tm;gz;ud;ex;	0
 蒋易	jiang;cc;cc;cj;zk;ti;lk;au;cc; yi;ow;ow;ow;vi,vu;ah;oe;jq;ow;	0
+
+# 2026-12-16 新增：AIHOT 语料挖词人名（9 词）
+勒汉恩	le;gl;gl;lg,gl;vu;ts;ts;af;cl; han;dy;dy;dy;kl;ee;kr;ic;dy; en;yx;kx;xy;nn;wp;rh;ld;wx;	0
+阿莫代伊	a;ek;ek;ek;bj,bo;nr;tz;bs;ek; mo;cd;cd;cd,ct;zx;tk;lm;aj;cd; dai;ry;ry;ry;xa,xh;op;jp;wa;rg; yi;ry,rp;ry;ry;xu;ok;jt;wv;ry;	0
+纽森	niu;si;si;si;eg;vg;ig;xn;si; sen;mm;mm;ml;ww;dd;ee;ss;ll;	0
+高尔斯	gao;wk;wk;wk;io;yr;gg;ym;wk; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; si;cj;qj;jq,qj;vp;tl;zt;ad;qj;	0
+阿尔珀格	a;ek;ek;ek;bj,bo;nr;tz;bs;ek; er;dx;dx;dx,xd;gf;nf;xy;qi;ex; po;wb;wb;wb;as;ma;nu;gr;wb; ge;mk;mk;mg;wo;dr;es;st;lk;	0
+魏哲家	wei;hg;hg;gw;us;hi;xa;tv;hv; zhe;fk;fk;kv;jo;qr;ud;rr;fk; jia;bu;bu;bu;ih;jo;wj;pe;gn;	0
+方汉	fang;wv;dw;dg,wd,dp,dw;ff;ys;lf;yy;wp; han;dy;dy;dy;kl;ee;kr;ic;dy;	0
+周俊	zhou;kk;kk;kj,kk;oo,uo;br;md;mf;pk; jun;rw;rw;rj,rw;xj;oe;jh;wc;rw;	0
+朱达	zhu;pw;pw,nn;pw;ee;hd;ta;ri;pw; da;zd;zd;zd;xq;yk,xk;mu;dp;zd;	0
 许稚	xu;yw;yw;yw;cs;ij;sn;yt;yu; zhi;hv;hf;hv;ua;hg;xu;tw;ha;	947

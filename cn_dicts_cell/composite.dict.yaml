@@ -622742,3 +622742,6 @@ sort: by_weight
 
 # 2026-12-16 新增：知乎热榜缺词固定搭配（1 词）
 历政地	li;il;il;il;ru;ms,xs;xs;dl;il; zheng;vw;vw;wv;dj;mk;fh;gh;vw; di;ty;ty;ty;gr,ga;gd;ge;f,fb;ty;	0
+
+# 2026-12-16 新增：AIHOT 语料挖词固定搭配（1 词）
+植入后门	zhi;mq;mq;mv;wd,wu;dm;ef;sf;lv; ru;pn;pn;pd;ee,uh;oh;ju;ty;pn; hou;ik;pk;pk;uo;hr;xd;rg;pk; men;dv;dv;dg;oo;ls;am;uy;dv;	0
